@@ -1,0 +1,19 @@
+﻿/* Themify Customize Styling */
+#header a {	
+	color: #ffffff;
+	color: rgba(255,255,255,1.00); 
+}
+#main-nav a {	
+	font-family:Roboto;
+	background-color: transparent; 
+}
+#main-nav a, #main-nav > li > a {	
+	color: #ffffff;
+	color: rgba(255,255,255,1.00); 
+}
+
+/* Themify Custom CSS */
+#headerwrap {
+	background: rgba(000,000,000,0.5)!important;
+}
+
